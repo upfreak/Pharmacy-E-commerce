@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:pharmaco/app_colors.dart';
+import 'package:pharmaco/view/screen/account_password/verify_your_account_secound_screen.dart';
 import 'package:pharmaco/view/widget/custom_app_bar.dart';
 import 'package:pharmaco/view/widget/email_input_widget.dart';
 import 'package:pharmaco/view/widget/generic_flexible_button.dart';
@@ -20,7 +21,9 @@ class VerifyYourAccountScreen extends StatelessWidget {
             SizedBox(height: 10,),
             EmailInputWidget(inputHint: "ahmed@gmail.com"),
             SizedBox(height: 20,),
-            GenericFlexibleButton(text: "Continue", minWidth: MediaQuery.of(context).size.width*.8, minHeight: MediaQuery.of(context).size.height*.09, fontSize: 24, onPressed: (){})
+            GenericFlexibleButton(text: "Continue", minWidth: MediaQuery.of(context).size.width*.8, minHeight: MediaQuery.of(context).size.height*.09, fontSize: 24, onPressed: (){
+                Navigator.push(context, MaterialPageRoute(builder: (context) => const VerifyYourAccountSecoundScreen() ));
+            })
             ,Container(padding: EdgeInsets.only(left: MediaQuery.of(context).size.width*.25,top: 10),
               child: Row(
                 children: [
